@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparansi AI - EduTrack AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/transparency.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>EduTrack AI</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="kelas.html">Kelas</a></li>
+                <li><a href="ai-chat.html">AI Asisten</a></li>
+                <li><a href="transparency.html" class="active">Transparansi AI</a></li>
+                <li><a href="about.html">Tentang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="transparency-hero">
+        <div class="container">
+            <h1><i class="fas fa-shield-check"></i> AI Transparency Tracker</h1>
+            <p>Monitoring dan evaluasi penggunaan AI secara transparan dan etis</p>
+        </div>
+    </section>
+
+    <section class="transparency-section">
+        <div class="container">
+            <div class="transparency-grid">
+                <div class="transparency-main">
+                    <div class="log-header">
+                        <h2>Log Interaksi AI</h2>
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">Semua</button>
+                            <button class="filter-btn" data-filter="etis">Etis</button>
+                            <button class="filter-btn" data-filter="warning">Perlu Review</button>
+                            <button class="filter-btn" data-filter="danger">Berisiko</button>
+                        </div>
+                    </div>
+
+                    <div class="log-list">
+                        <div class="log-item" data-status="etis">
+                            <div class="log-indicator success">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="log-content">
+                                <div class="log-header-row">
+                                    <h3>Pertanyaan tentang Integral</h3>
+                                    <span class="log-time">2 jam lalu</span>
+                                </div>
+                                <div class="log-question">
+                                    <strong>Pertanyaan:</strong> "Bagaimana cara menyelesaikan integral x² dx?"
+                                </div>
+                                <div class="log-purpose">
+                                    <strong>Tujuan:</strong> Memahami konsep dan metode penyelesaian
+                                </div>
+                                <div class="log-tags">
+                                    <span class="tag success">✓ Etis</span>
+                                    <span class="tag-info">Matematika</span>
+                                    <span class="tag-info">Pemahaman Konsep</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="log-item" data-status="etis">
+                            <div class="log-indicator success">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="log-content">
+                                <div class="log-header-row">
+                                    <h3>Verifikasi Pemahaman</h3>
+                                    <span class="log-time">3 jam lalu</span>
+                                </div>
+                                <div class="log-question">
+                                    <strong>Pertanyaan:</strong> "Apakah langkah penyelesaian saya sudah benar?"
+                                </div>
+                                <div class="log-purpose">
+                                    <strong>Tujuan:</strong> Konfirmasi pemahaman dan validasi metode
+                                </div>
+                                <div class="log-tags">
+                                    <span class="tag success">✓ Etis</span>
+                                    <span class="tag-info">Matematika</span>
+                                    <span class="tag-info">Verifikasi</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="log-item" data-status="warning">
+                            <div class="log-indicator warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="log-content">
+                                <div class="log-header-row">
+                                    <h3>Permintaan Jawaban Langsung</h3>
+                                    <span class="log-time">5 jam lalu</span>
+                                </div>
+                                <div class="log-question">
+                                    <strong>Pertanyaan:</strong> "Berikan jawaban untuk soal nomor 5"
+                                </div>
+                                <div class="log-purpose">
+                                    <strong>Tujuan:</strong> Meminta jawaban langsung tanpa proses
+                                </div>
+                                <div class="log-tags">
+                                    <span class="tag warning">⚠ Perlu Review</span>
+                                    <span class="tag-info">Matematika</span>
+                                    <span class="tag-info">Jawaban Langsung</span>
+                                </div>
+                                <div class="log-note warning">
+                                    <i class="fas fa-info-circle"></i>
+                                    AI merespons dengan penjelasan konsep, bukan jawaban langsung
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="log-item" data-status="etis">
+                            <div class="log-indicator success">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="log-content">
+                                <div class="log-header-row">
+                                    <h3>Penjelasan Fotosintesis</h3>
+                                    <span class="log-time">1 hari lalu</span>
+                                </div>
+                                <div class="log-question">
+                                    <strong>Pertanyaan:</strong> "Jelaskan proses fotosintesis secara sederhana"
+                                </div>
+                                <div class="log-purpose">
+                                    <strong>Tujuan:</strong> Memahami konsep biologi
+                                </div>
+                                <div class="log-tags">
+                                    <span class="tag success">✓ Etis</span>
+                                    <span class="tag-info">Biologi</span>
+                                    <span class="tag-info">Pemahaman Konsep</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transparency-sidebar">
+                    <div class="stats-card">
+                        <h3><i class="fas fa-chart-bar"></i> Ringkasan Statistik</h3>
+                        <div class="stats-grid-trans">
+                            <div class="stat-item-trans">
+                                <div class="stat-icon-trans success">42</div>
+                                <span>Etis</span>
+                            </div>
+                            <div class="stat-item-trans">
+                                <div class="stat-icon-trans warning">5</div>
+                                <span>Review</span>
+                            </div>
+                            <div class="stat-item-trans">
+                                <div class="stat-icon-trans danger">1</div>
+                                <span>Berisiko</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ethics-score-card">
+                        <h3><i class="fas fa-award"></i> Skor Transparansi</h3>
+                        <div class="score-circle">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="#e5e7eb" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="#10b981" stroke-width="8" stroke-dasharray="283" stroke-dashoffset="42" transform="rotate(-90 50 50)"/>
+                            </svg>
+                            <div class="score-value">92%</div>
+                        </div>
+                        <p class="score-label">Penggunaan AI yang Bertanggung Jawab</p>
+                    </div>
+
+                    <div class="category-card">
+                        <h3><i class="fas fa-tags"></i> Kategori Interaksi</h3>
+                        <div class="category-list">
+                            <div class="category-item">
+                                <span>Pemahaman Konsep</span>
+                                <strong>32</strong>
+                            </div>
+                            <div class="category-item">
+                                <span>Verifikasi Jawaban</span>
+                                <strong>10</strong>
+                            </div>
+                            <div class="category-item">
+                                <span>Contoh Soal</span>
+                                <strong>6</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduTrack AI. Dibuat untuk Lomba Ilmiah Pendidikan & Etika AI</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/transparency.js"></script>
+</body>
+</html>

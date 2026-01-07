@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas Saya - EduTrack AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .kelas-section { padding: 3rem 0; background: var(--bg-secondary); }
+        .kelas-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .kelas-card { background: white; border-radius: 1rem; overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition); }
+        .kelas-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-xl); }
+        .kelas-header { height: 120px; background: linear-gradient(135deg, #6366f1, #8b5cf6); padding: 1.5rem; color: white; }
+        .kelas-body { padding: 1.5rem; }
+        .kelas-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .kelas-teacher { opacity: 0.9; font-size: 0.9375rem; }
+        .kelas-stats { display: flex; gap: 1rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); }
+        .stat { display: flex; align-items: center; gap: 0.5rem; color: var(--text-secondary); font-size: 0.875rem; }
+        .tugas-badge { display: inline-block; padding: 0.25rem 0.75rem; background: var(--warning); color: white; border-radius: 1rem; font-size: 0.75rem; font-weight: 600; margin-top: 0.5rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"><i class="fas fa-graduation-cap"></i><span>EduTrack AI</span></div>
+            <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="kelas.html" class="active">Kelas</a></li>
+                <li><a href="ai-chat.html">AI Asisten</a></li>
+                <li><a href="transparency.html">Transparansi AI</a></li>
+                <li><a href="about.html">Tentang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="kelas-section">
+        <div class="container">
+            <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Kelas Saya</h1>
+            <p style="color: var(--text-secondary); margin-bottom: 2rem;">Kelola tugas dan materi pembelajaran Anda</p>
+
+            <div class="kelas-grid">
+                <div class="kelas-card">
+                    <div class="kelas-header" style="background: linear-gradient(135deg, #6366f1, #4f46e5);">
+                        <div class="kelas-title">Matematika Kelas 12</div>
+                        <div class="kelas-teacher">Pak Budi Santoso</div>
+                    </div>
+                    <div class="kelas-body">
+                        <p style="color: var(--text-secondary); margin-bottom: 1rem;">Kalkulus dan Integral</p>
+                        <span class="tugas-badge"><i class="fas fa-exclamation-circle"></i> 2 Tugas Baru</span>
+                        <div class="kelas-stats">
+                            <div class="stat"><i class="fas fa-users"></i> 32 Siswa</div>
+                            <div class="stat"><i class="fas fa-tasks"></i> 8 Tugas</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kelas-card">
+                    <div class="kelas-header" style="background: linear-gradient(135deg, #10b981, #059669);">
+                        <div class="kelas-title">Biologi Kelas 12</div>
+                        <div class="kelas-teacher">Bu Siti Aminah</div>
+                    </div>
+                    <div class="kelas-body">
+                        <p style="color: var(--text-secondary); margin-bottom: 1rem;">Genetika dan Evolusi</p>
+                        <span class="tugas-badge"><i class="fas fa-exclamation-circle"></i> 1 Tugas Baru</span>
+                        <div class="kelas-stats">
+                            <div class="stat"><i class="fas fa-users"></i> 30 Siswa</div>
+                            <div class="stat"><i class="fas fa-tasks"></i> 6 Tugas</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kelas-card">
+                    <div class="kelas-header" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+                        <div class="kelas-title">Fisika Kelas 12</div>
+                        <div class="kelas-teacher">Pak Ahmad Rahman</div>
+                    </div>
+                    <div class="kelas-body">
+                        <p style="color: var(--text-secondary); margin-bottom: 1rem;">Mekanika dan Termodinamika</p>
+                        <span class="tugas-badge" style="background: var(--success);"><i class="fas fa-check-circle"></i> Semua Selesai</span>
+                        <div class="kelas-stats">
+                            <div class="stat"><i class="fas fa-users"></i> 28 Siswa</div>
+                            <div class="stat"><i class="fas fa-tasks"></i> 10 Tugas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduTrack AI. Dibuat untuk Lomba Ilmiah Pendidikan & Etika AI</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

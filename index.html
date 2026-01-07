@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack AI - Transparent Learning & AI Usage Monitoring</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>EduTrack AI</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="kelas.html">Kelas</a></li>
+                <li><a href="ai-chat.html">AI Asisten</a></li>
+                <li><a href="transparency.html">Transparansi AI</a></li>
+                <li><a href="about.html">Tentang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Platform Pembelajaran dengan <span class="gradient-text">Transparansi AI</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Memastikan AI sebagai asisten belajar yang etis, bukan pengganti berpikir kritis
+                </p>
+                <div class="hero-buttons">
+                    <a href="dashboard.html" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i> Mulai Sekarang
+                    </a>
+                    <a href="how-it-works.html" class="btn btn-secondary">
+                        <i class="fas fa-play-circle"></i> Cara Kerja
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Asisten</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Tracking</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Transparansi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tantangan</span>
+                <h2>Mengapa Ini Penting?</h2>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon danger">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <h3>Joki Tugas dengan AI</h3>
+                    <p>Siswa menggunakan AI untuk menyelesaikan tugas tanpa proses belajar</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon warning">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Penurunan Critical Thinking</h3>
+                    <p>Ketergantungan pada AI mengurangi kemampuan berpikir kritis</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon info">
+                        <i class="fas fa-eye-slash"></i>
+                    </div>
+                    <h3>Kurangnya Transparansi</h3>
+                    <p>Sulit melacak bagaimana siswa menggunakan AI dalam belajar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fitur Utama</span>
+                <h2>Solusi Komprehensif untuk Pembelajaran Digital</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>Sistem Kelas Digital</h3>
+                    <p>Platform pembelajaran mirip Google Classroom dengan manajemen tugas dan materi</p>
+                    <a href="kelas.html" class="feature-link">
+                        Lihat Kelas <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Activity Tracker</h3>
+                    <p>Pelacakan visual aktivitas belajar: browser, AI chat, dan referensi</p>
+                    <a href="dashboard.html" class="feature-link">
+                        Lihat Dashboard <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Asisten Belajar</h3>
+                    <p>Chatbot AI yang memberikan penjelasan, contoh, dan ringkasan materi</p>
+                    <a href="ai-chat.html" class="feature-link">
+                        Coba AI Chat <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Transparency Tracker</h3>
+                    <p>Log interaksi AI dengan indikator etika: etis, perlu klarifikasi, atau berisiko</p>
+                    <a href="transparency.html" class="feature-link">
+                        Lihat Transparansi <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>AI Checker</h3>
+                    <p>Analisis konseptual proses pengerjaan tugas dan penggunaan AI</p>
+                    <a href="ai-checker.html" class="feature-link">
+                        Pelajari Lebih <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Etika Akademik</h3>
+                    <p>Dashboard skor transparansi dan edukasi penggunaan AI yang bertanggung jawab</p>
+                    <a href="ethics.html" class="feature-link">
+                        Dashboard Etika <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Preview -->
+    <section class="how-it-works-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Cara Kerja</span>
+                <h2>Alur Sistem EduTrack AI</h2>
+            </div>
+            <div class="workflow-steps">
+                <div class="workflow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Tugas Diberikan</h3>
+                        <p>Guru memberikan tugas melalui platform</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Proses Belajar</h3>
+                        <p>Siswa mengerjakan dengan bantuan AI</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Tracking Aktivitas</h3>
+                        <p>Sistem merekam interaksi dan durasi</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Laporan Transparansi</h3>
+                        <p>Guru melihat proses belajar siswa</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="how-it-works.html" class="btn btn-primary">
+                    Pelajari Detail <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Pengguna Aktif</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="stat-number" data-target="5000">0</div>
+                    <div class="stat-label">Tugas Selesai</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">Skor Etika</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="stat-number" data-target="85">0</div>
+                    <div class="stat-label">Transparansi</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Siap Memulai Pembelajaran yang Transparan?</h2>
+                <p>Bergabunglah dengan revolusi pendidikan digital yang etis dan bertanggung jawab</p>
+                <a href="dashboard.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-rocket"></i> Mulai Demo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>EduTrack AI</span>
+                    </div>
+                    <p>Platform pembelajaran dengan transparansi penggunaan AI untuk pendidikan yang etis</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="kelas.html">Kelas</a></li>
+                        <li><a href="ai-chat.html">AI Asisten</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="how-it-works.html">Cara Kerja</a></li>
+                        <li><a href="why-matters.html">Mengapa Penting</a></li>
+                        <li><a href="research.html">Penelitian</a></li>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@edutrack-ai.com</li>
+                        <li><i class="fas fa-phone"></i> +62 812 3456 7890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduTrack AI. Dibuat untuk Lomba Ilmiah Pendidikan & Etika AI</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

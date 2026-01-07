@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Asisten - EduTrack AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ai-chat.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>EduTrack AI</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="kelas.html">Kelas</a></li>
+                <li><a href="ai-chat.html" class="active">AI Asisten</a></li>
+                <li><a href="transparency.html">Transparansi AI</a></li>
+                <li><a href="about.html">Tentang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- AI Chat Section -->
+    <section class="chat-section">
+        <div class="container">
+            <div class="chat-layout">
+                <!-- Sidebar -->
+                <div class="chat-sidebar">
+                    <div class="sidebar-header">
+                        <h3>
+                            <i class="fas fa-history"></i>
+                            Riwayat Chat
+                        </h3>
+                        <button class="btn-new-chat" id="newChatBtn">
+                            <i class="fas fa-plus"></i>
+                            Chat Baru
+                        </button>
+                    </div>
+                    <div class="chat-history">
+                        <div class="history-item active">
+                            <div class="history-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <div class="history-info">
+                                <h4>Integral Tertentu</h4>
+                                <p>2 jam lalu</p>
+                            </div>
+                        </div>
+                        <div class="history-item">
+                            <div class="history-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="history-info">
+                                <h4>Fotosintesis</h4>
+                                <p>5 jam lalu</p>
+                            </div>
+                        </div>
+                        <div class="history-item">
+                            <div class="history-icon">
+                                <i class="fas fa-atom"></i>
+                            </div>
+                            <div class="history-info">
+                                <h4>Gerak Parabola</h4>
+                                <p>Kemarin</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Chat Area -->
+                <div class="chat-main">
+                    <!-- Chat Header -->
+                    <div class="chat-header">
+                        <div class="chat-header-info">
+                            <div class="ai-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div>
+                                <h3>AI Asisten Pembelajaran</h3>
+                                <p class="status-online">
+                                    <span class="status-dot"></span>
+                                    Siap Membantu
+                                </p>
+                            </div>
+                        </div>
+                        <div class="chat-header-actions">
+                            <button class="btn-icon" title="Info">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Ethics Warning -->
+                    <div class="ethics-banner">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <strong>Gunakan AI sebagai alat bantu belajar, bukan pengganti berpikir!</strong>
+                            <p>Semua interaksi Anda akan tercatat untuk transparansi pembelajaran</p>
+                        </div>
+                    </div>
+
+                    <!-- Chat Messages -->
+                    <div class="chat-messages" id="chatMessages">
+                        <!-- Welcome Message -->
+                        <div class="message ai-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-bubble">
+                                    <p>Halo! Saya AI Asisten Pembelajaran. Saya di sini untuk membantu Anda memahami konsep, bukan mengerjakan tugas Anda. 👋</p>
+                                    <p>Bagaimana saya bisa membantu Anda hari ini?</p>
+                                </div>
+                                <span class="message-time">10:00</span>
+                            </div>
+                        </div>
+
+                        <!-- Sample Conversation -->
+                        <div class="message user-message">
+                            <div class="message-content">
+                                <div class="message-bubble">
+                                    <p>Bisakah Anda menjelaskan konsep integral tertentu?</p>
+                                </div>
+                                <span class="message-time">10:05</span>
+                            </div>
+                        </div>
+
+                        <div class="message ai-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-bubble">
+                                    <div class="message-label explanation">
+                                        <i class="fas fa-lightbulb"></i>
+                                        Penjelasan Konsep
+                                    </div>
+                                    <p><strong>Integral Tertentu</strong> adalah integral yang memiliki batas atas dan batas bawah. Integral ini menghasilkan nilai numerik, bukan fungsi.</p>
+                                    <p>Notasi matematis: ∫[a,b] f(x) dx</p>
+                                    <p>Di mana:</p>
+                                    <ul>
+                                        <li>a = batas bawah</li>
+                                        <li>b = batas atas</li>
+                                        <li>f(x) = fungsi yang diintegralkan</li>
+                                    </ul>
+                                </div>
+                                <span class="message-time">10:06</span>
+                            </div>
+                        </div>
+
+                        <div class="message user-message">
+                            <div class="message-content">
+                                <div class="message-bubble">
+                                    <p>Bisa berikan contoh soalnya?</p>
+                                </div>
+                                <span class="message-time">10:08</span>
+                            </div>
+                        </div>
+
+                        <div class="message ai-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-bubble">
+                                    <div class="message-label example">
+                                        <i class="fas fa-book-open"></i>
+                                        Contoh Soal
+                                    </div>
+                                    <p><strong>Contoh:</strong> Hitung ∫[0,2] x² dx</p>
+                                    <p><strong>Langkah Penyelesaian:</strong></p>
+                                    <ol>
+                                        <li>Integralkan x² → (x³/3)</li>
+                                        <li>Substitusi batas atas (2): (2³/3) = 8/3</li>
+                                        <li>Substitusi batas bawah (0): (0³/3) = 0</li>
+                                        <li>Hasil: 8/3 - 0 = 8/3 ≈ 2.67</li>
+                                    </ol>
+                                    <p>Sekarang coba Anda kerjakan soal sejenis dengan fungsi berbeda!</p>
+                                </div>
+                                <span class="message-time">10:09</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Suggestions -->
+                    <div class="quick-suggestions">
+                        <button class="suggestion-chip">
+                            <i class="fas fa-question-circle"></i>
+                            Jelaskan konsep...
+                        </button>
+                        <button class="suggestion-chip">
+                            <i class="fas fa-book"></i>
+                            Berikan contoh...
+                        </button>
+                        <button class="suggestion-chip">
+                            <i class="fas fa-list"></i>
+                            Buatkan ringkasan...
+                        </button>
+                    </div>
+
+                    <!-- Chat Input -->
+                    <div class="chat-input-area">
+                        <div class="input-wrapper">
+                            <button class="btn-attachment">
+                                <i class="fas fa-paperclip"></i>
+                            </button>
+                            <input 
+                                type="text" 
+                                class="chat-input" 
+                                id="chatInput" 
+                                placeholder="Ketik pertanyaan Anda..."
+                                autocomplete="off"
+                            >
+                            <button class="btn-send" id="sendBtn">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <p class="input-hint">
+                            <i class="fas fa-info-circle"></i>
+                            Gunakan AI untuk memahami konsep, bukan menyalin jawaban
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Info Panel -->
+                <div class="chat-info-panel">
+                    <div class="info-section">
+                        <h4>
+                            <i class="fas fa-chart-pie"></i>
+                            Statistik Sesi
+                        </h4>
+                        <div class="info-stats">
+                            <div class="info-stat">
+                                <span class="stat-value">8</span>
+                                <span class="stat-label">Pertanyaan</span>
+                            </div>
+                            <div class="info-stat">
+                                <span class="stat-value">15</span>
+                                <span class="stat-label">Menit</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-section">
+                        <h4>
+                            <i class="fas fa-tags"></i>
+                            Topik Dibahas
+                        </h4>
+                        <div class="topic-tags">
+                            <span class="tag">Matematika</span>
+                            <span class="tag">Integral</span>
+                            <span class="tag">Kalkulus</span>
+                        </div>
+                    </div>
+
+                    <div class="info-section">
+                        <h4>
+                            <i class="fas fa-shield-check"></i>
+                            Status Etika
+                        </h4>
+                        <div class="ethics-status">
+                            <div class="ethics-indicator success">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Penggunaan Etis</span>
+                            </div>
+                            <p class="ethics-note">
+                                Anda menggunakan AI untuk memahami konsep, bukan menyalin jawaban
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-section">
+                        <h4>
+                            <i class="fas fa-lightbulb"></i>
+                            Tips Penggunaan
+                        </h4>
+                        <ul class="tips-list">
+                            <li>Ajukan pertanyaan spesifik</li>
+                            <li>Minta penjelasan, bukan jawaban langsung</li>
+                            <li>Verifikasi informasi dari sumber lain</li>
+                            <li>Gunakan untuk memahami, bukan mengerjakan</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>EduTrack AI</span>
+                    </div>
+                    <p>Platform pembelajaran dengan transparansi penggunaan AI untuk pendidikan yang etis</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="kelas.html">Kelas</a></li>
+                        <li><a href="ai-chat.html">AI Asisten</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="how-it-works.html">Cara Kerja</a></li>
+                        <li><a href="why-matters.html">Mengapa Penting</a></li>
+                        <li><a href="research.html">Penelitian</a></li>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@edutrack-ai.com</li>
+                        <li><i class="fas fa-phone"></i> +62 812 3456 7890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduTrack AI. Dibuat untuk Lomba Ilmiah Pendidikan & Etika AI</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/ai-chat.js"></script>
+</body>
+</html>
